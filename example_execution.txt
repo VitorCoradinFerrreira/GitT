@@ -1,0 +1,27 @@
+Exemplo de execução (modo texto):
+
+$ python agent.py
+Agente MCP simples iniciado. Diga 'ajuda' para ver comandos.
+
+Escolha entrada: (1) Voz (2) Texto
+Modo (v/t): t
+Comando> adicionar leite, ovos e pão
+Adicionado: leite
+Adicionado: ovos
+Adicionado: pão
+
+Escolha entrada: (1) Voz (2) Texto
+Modo (v/t): t
+Comando> listar
+=== Lista de Compras ===
+1. leite
+2. ovos
+3. pão
+
+Escolha entrada: (1) Voz (2) Texto
+Modo (v/t): t
+Comando> enviar
+Abrindo WhatsApp com mensagem pré-preenchida...
+https://wa.me/?text=Lista+de+compras%3A%0A-+leite%0A-+ovos%0A-+p%C3%A3o
+
+(Se o navegador abrir, a URL leva para WhatsApp Web ou app com a mensagem pronta)
